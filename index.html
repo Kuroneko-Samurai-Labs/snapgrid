@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SnapGrid — Privacy-First Web Table &amp; List Extractor</title>
+    <meta
+      name="description"
+      content="Extract web tables and repeating card lists to Excel (.xlsx), CSV, JSON, and Markdown 100% locally in Chrome. No account, no tracking."
+    />
+    <style>
+      :root { --indigo: #4f46e5; --slate-900: #0f172a; --slate-600: #475569; --slate-200: #e2e8f0; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--slate-900); background: #f8fafc; line-height: 1.65; }
+      .wrap { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+      .badge { display: inline-block; background: #ecfdf5; color: #047857; padding: 5px 12px; border-radius: 999px; font-weight: 600; font-size: 0.85rem; }
+      h1 { font-size: 2.3rem; line-height: 1.2; margin: 16px 0 12px; }
+      .lead { font-size: 1.1rem; color: var(--slate-600); max-width: 680px; margin-bottom: 28px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 32px 0; }
+      .card { background: #fff; border: 1px solid var(--slate-200); border-radius: 14px; padding: 20px; }
+      .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+      .card p { margin: 0; font-size: 0.92rem; color: var(--slate-600); }
+      .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
+      .plan { background: #fff; border: 1px solid var(--slate-200); border-radius: 16px; padding: 24px; }
+      .plan.pro { border: 2px solid var(--indigo); }
+      .price { font-size: 2rem; font-weight: 800; margin: 8px 0; }
+      .price span { font-size: 0.95rem; font-weight: 500; color: var(--slate-600); }
+      ul { padding-left: 18px; color: var(--slate-600); font-size: 0.93rem; }
+      footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--slate-200); font-size: 0.88rem; color: var(--slate-600); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+      a { color: var(--indigo); text-decoration: none; font-weight: 600; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <span class="badge">100% Local Processing · Zero Data Collection</span>
+      <h1>SnapGrid — Web Table &amp; List Extractor for Chrome</h1>
+      <p class="lead">
+        Turn any HTML table or repeating card list on the web into clean Excel (<code>.xlsx</code>),
+        CSV, JSON, or Markdown in seconds — directly inside Chrome Side Panel with zero server uploads.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Auto-Detect + 2-Click Smart Pick</h3>
+          <p>Automatically finds tables and modern card grids. Need something custom? Click any 2 items and SnapGrid infers the pattern instantly.</p>
+        </div>
+        <div class="card">
+          <h3>Multi-Page &amp; Infinite Scroll</h3>
+          <p>Capture across paginated lists and infinite-scroll pages automatically, deduplicated and ready for analysis.</p>
+        </div>
+        <div class="card">
+          <h3>100% Privacy-First</h3>
+          <p>Everything runs locally in your browser. No account required, no tracking, and no webpage data ever sent to external servers.</p>
+        </div>
+      </div>
+
+      <h2>Simple, Transparent Pricing</h2>
+      <div class="pricing">
+        <div class="plan">
+          <h3>Free</h3>
+          <div class="price">$0 <span>forever</span></div>
+          <ul>
+            <li>Auto-detect tables &amp; card lists</li>
+            <li>2-click Smart Manual Picker</li>
+            <li>Copy to Excel / Google Sheets (TSV)</li>
+            <li>CSV export (up to 100 rows / page)</li>
+          </ul>
+        </div>
+        <div class="plan pro">
+          <h3>SnapGrid Pro</h3>
+          <div class="price">$6.99 <span>/ month · or $49 / year</span></div>
+          <ul>
+            <li>Unlimited rows &amp; pages</li>
+            <li>Auto-Pagination &amp; Infinite Scroll capture</li>
+            <li>Native Excel (.xlsx), JSON &amp; Markdown export</li>
+            <li>Unlimited local site Recipes</li>
+          </ul>
+        </div>
+      </div>
+
+      <footer>
+        <span>© 2026 Kuroneko Samurai Labs</span>
+        <span>
+          <a href="./privacy-policy.html">Privacy Policy</a>
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>
